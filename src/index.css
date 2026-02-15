@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #000;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #000;
+}
+button{
+  cursor: pointer;
+}
+
+*{
+  /* font-family: "Playfair Display", serif !important;*/
+   font-optical-sizing: auto;
+}
+
+.bg_ring {
+  background-image: url('../assets/ring-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
